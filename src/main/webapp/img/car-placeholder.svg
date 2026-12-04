@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Фото відсутнє">
+  <rect width="320" height="200" fill="#e9edf3"/>
+  <path d="M60 130h200l-14-40a14 14 0 0 0-13-9h-60l-18-24a14 14 0 0 0-11-6h-37a14 14 0 0 0-13 9l-18 41z"
+        fill="#c3ccd9"/>
+  <rect x="50" y="118" width="220" height="30" rx="10" fill="#aeb9cb"/>
+  <circle cx="100" cy="150" r="16" fill="#7d8aa0"/>
+  <circle cx="220" cy="150" r="16" fill="#7d8aa0"/>
+  <circle cx="100" cy="150" r="7" fill="#e9edf3"/>
+  <circle cx="220" cy="150" r="7" fill="#e9edf3"/>
+</svg>
