@@ -30,6 +30,13 @@
 
 Архітектура: MVC (сервлети → сервіси → DAO), JSP + JSTL без скриплетів, JDBC з `PreparedStatement`.
 
+## Отримання коду
+
+```bash
+git clone https://github.com/Kit6405/autosalon.git
+cd autosalon
+```
+
 ## Налаштування бази даних
 
 ```bash
