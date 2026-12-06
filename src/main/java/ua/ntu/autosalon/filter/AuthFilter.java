@@ -31,6 +31,11 @@ public class AuthFilter implements Filter {
             response.sendRedirect(request.getContextPath() + "/login" + next);
             return;
         }
+        // Protected pages must not be cached: after logout the browser "Back" button
+        // has to request the page again (and get redirected to /login) instead of showing a copy
+        response.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, private");
+        response.setHeader("Pragma", "no-cache");
+        response.setDateHeader("Expires", 0);
         chain.doFilter(req, res);
     }
 }
