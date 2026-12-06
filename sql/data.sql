@@ -3,6 +3,7 @@
 --   admin@autosalon.ua     / Admin123!
 --   manager@autosalon.ua   / Manager123!   (also manager2@autosalon.ua)
 --   client@autosalon.ua    / Client123!    (also client2@autosalon.ua)
+SET NAMES utf8mb4;
 USE autosalon;
 
 INSERT INTO users (id, email, password_hash, full_name, phone, role) VALUES
