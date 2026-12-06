@@ -37,6 +37,18 @@ git clone https://github.com/Kit6405/autosalon.git
 cd autosalon
 ```
 
+## Швидкий запуск (демонстрація)
+
+Потрібен лише Docker Desktop. Скрипт сам запускає Docker, створює `.env`, збирає контейнери,
+чекає готовності й відкриває застосунок у браузері:
+
+```bash
+./start.sh          # запустити → http://localhost:8080/
+./start.sh stop     # зупинити
+./start.sh reset    # почати з чистою базою (тестові дані заново)
+./start.sh logs     # логи застосунку
+```
+
 ## Налаштування бази даних
 
 ```bash
